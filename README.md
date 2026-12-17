@@ -1,17 +1,15 @@
-Hello, I'm **Aqueuse**  \*
+Hello, I'm **M4keuse** 🐻
 
-Actually, I'm working on the release of [**Banana Man, the Space Monkeys**](https://ours-agile.itch.io/banana-man-the-space-monkeys), My first big game, made with Unity. I'm also working on other cool projects that bring me joy, like VoisinUp, robotic, manufacture, etc. Some are in the repositories [here](https://github.com/Aqueuse?tab=repositories).
+I'm an accomplished craftswoman, both in software and hardware 🛠️
 
-<p align="center">
-  <a href="https://ours-agile.itch.io/banana-man-the-space-monkeys">
-    <img alt="banana man" height="200px" src="https://raw.githubusercontent.com/Aqueuse/Aqueuse/main/capsule1_with_title.png"/>
-  </a>
-</p>
+Developer, maker, entrepreneur and technology enthusiast.
+I love building things, exploring new ideas and bringing people together.
 
-I'm an accomplished craftswoman, both in software development and more traditional technologies 🛠 <br> <center>and I love eating a cheesecake with a good coffee ❤🍰☕</center>
+I'm particularly passionate about drones, DefTech and Ukraine. 🇺🇦
 
-[<img alt="kofi" height="40px" src="https://raw.githubusercontent.com/Aqueuse/Aqueuse/main/logo_white_stroke.png"/>](https://ko-fi.com/aqueuse)
+And I still love eating cheesecake with a good coffee. 🖤🍰☕
 
-I also have a cool website if you want to do business with me : http://ours-agile.com/ :) 
+### Find me elsewhere
 
-\* It means Watery because my pseudonym was "*llo*" before, which sound like water in french language but "*llo*" is too short for some websites
+- 💜 [Twitch — Come hang out in my workshop](https://www.twitch.tv/m4keuse/)
+- 🐻 [Patreon — Support my adventures](https://www.patreon.com/cw/M4keuse)
